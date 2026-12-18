@@ -7,6 +7,8 @@ library(ggpubr)
 library(effects)
 library(splines)
 
+dat <- read.csv("project1neun.csv")
+
 acc <- dat %>%
   filter(ROI == "ACC")
 acc$treatment <- factor(
