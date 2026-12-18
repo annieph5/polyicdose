@@ -8,6 +8,8 @@ library(effects)
 library(splines)
 library(tidyverse)
 
+dat <- read.csv("pupweights.csv")
+
 scan_mod <- lmer(
   weight ~ total_scanned * day + sex + treatment +
     (1 | id) + (1 | litter_id),
