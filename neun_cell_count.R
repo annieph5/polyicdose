@@ -1,3 +1,11 @@
+library(lme4)
+library(lmerTest)
+library(dplyr)
+library(viridis)
+library(ggplot2)
+library(ggpubr)
+library(effects)
+library(splines)
 
 acc <- dat %>%
   filter(ROI == "ACC")
