@@ -36,7 +36,7 @@ df$sex = as.factor(df$sex)
 df$sex = relevel(df$sex, ref = "M")
 #set male as default for comparison
 
-model <- mincLmer(absjac ~ treatment*day + sex + (1|mouse) + (1|mom_ID) , df, mask = mask)
+model <- mincLmer(absjac ~ treatment:day + sex + (1|mouse) + (1|mom_ID) , df, mask = mask)
 quickfdr2 = mincFDR(mincLmerEstimateDF(model))
 quickfdr2
 
