@@ -20,7 +20,7 @@ acc <- dat %>%
   filter(ROI == "ACC")
 
 acc_model <- lmer(
-  slice_value ~ treatment + sex + (1|ID),
+  slice_value ~ treatment + sex + (1|ID) + (1|litter),
   data = acc
 )
 
