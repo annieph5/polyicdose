@@ -15,6 +15,7 @@ library(emmeans)
 library(dplyr)
 library(ggplot2)
 
+dat <- read.csv("project1iba1.csv")
 acc <- dat %>%
   filter(ROI == "ACC")
 
