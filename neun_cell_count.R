@@ -17,7 +17,7 @@ acc$treatment <- factor(
 )
 unique(acc$treatment)
 acc_model <- lmer(
-  slice_value ~ treatment + sex + (1|ID) + (1|Mom_ID),
+  slice_value ~ treatment + sex + (1|ID) + (1|litter),
   data = acc
 )
 
@@ -51,7 +51,7 @@ dg_data$treatment <- factor(
 )
 unique(dg_data$treatment)
 dg_model <- lmer(
-  slice_value ~ treatment + sex + (1|ID) + (1|Mom_ID),
+  slice_value ~ treatment + sex + (1|ID) + (1|litter),
   data = dg_data
 )
 
@@ -102,7 +102,7 @@ s1_data$treatment <- factor(
 )
 
 s1_model <- lmer(
-  slice_value ~ treatment + sex + (1|ID) + (1|Mom_ID),
+  slice_value ~ treatment + sex + (1|ID) + (1|litter),
   data = s1_data
 )
 
